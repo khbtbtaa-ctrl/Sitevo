@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SITEVO | تصميم وتطوير المواقع</title>
+<meta name="description" content="SITEVO: تصميم وتطوير مواقع إلكترونية للمحلات والمطاعم والشركات والأفراد.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2338bdf8'/><text x='16' y='23' font-size='20' font-family='Arial' font-weight='700' text-anchor='middle' fill='%2307101f'>S</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07101f;--card:#0e1b31;--line:#1e3150;--sky:#38bdf8;--text:#fff;--mut:#a9b8ce;color-scheme:dark}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--text);font:400 17px/1.8 Cairo,Tahoma,sans-serif;overflow-x:hidden}
+[lang=en] body{font-family:Inter,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+.w{width:min(1140px,100% - 36px);margin-inline:auto}
+header{position:sticky;top:0;z-index:20;background:#07101fe8;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:12px}
+.logo{font:800 24px Inter,sans-serif;letter-spacing:1px;direction:ltr}.logo b{color:var(--sky)}
+nav{display:flex;gap:22px;font-size:15px;color:var(--mut)}nav a:hover{color:var(--sky)}
+.tools{display:flex;gap:10px}.tools button{border:1px solid var(--line);border-radius:8px;padding:2px 12px;font:600 14px Inter,sans-serif;min-height:38px}
+#menu{display:none}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:80px 0;position:relative}
+.hero:before{content:"";position:absolute;inset:-80px 0;background:radial-gradient(closest-side at 50% 50%,#1d6fb83d,transparent);z-index:-1}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.35;font-weight:800}
+h2{font-size:clamp(27px,3.6vw,40px);line-height:1.4;margin-bottom:36px}
+h3{font-size:20px;line-height:1.5;margin-bottom:6px}
+p{color:var(--mut)}.hero p{margin:20px 0 30px;font-size:19px;max-width:52ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 26px;border-radius:10px;font-weight:600;border:1px solid var(--line);transition:.25s}
+.btn.main{background:linear-gradient(135deg,#7dd3fc,#38bdf8);color:#05101f;border-color:transparent}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 28px #38bdf840}
+.browser{border:1px solid #2b4a75;border-radius:16px;overflow:hidden;background:#0b1526;box-shadow:0 30px 80px #000a,0 0 60px #38bdf825;animation:float 7s ease-in-out infinite}
+.top{display:flex;gap:6px;padding:11px 14px;background:#132440;direction:ltr;align-items:center}.top i{width:9px;height:9px;border-radius:50%;background:#48658f}.top span{margin-inline:auto;font:12px Inter,sans-serif;color:var(--mut)}
+.screen{padding:18px;background:#fbfaf7;color:#1c2433}
+.banner{background:linear-gradient(120deg,#123a5c,#1b6a93);color:#fff;border-radius:12px;padding:26px 20px;font-weight:800;font-size:20px}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.dishes div{background:#eef1f5;border-radius:10px;padding:8px;font-size:13px}.dishes i{display:block;height:54px;border-radius:7px;background:radial-gradient(circle,#f4a340 35%,#fde9c8 37%)}
+@keyframes float{50%{transform:translateY(-10px)}}
+section{padding:76px 0}
+.alt{background:#0a1528;border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:.3s}
+.card:hover{border-color:var(--sky);transform:translateY(-6px);box-shadow:0 16px 40px #38bdf81f}
+.card svg{width:44px;height:44px;padding:9px;border-radius:11px;background:#38bdf81a;stroke:var(--sky);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.work{padding:0;overflow:hidden}.work .info{padding:18px 22px}
+.mini{background:var(--m);color:var(--t);padding:14px;height:210px;font-size:12px;line-height:1.6}
+.mini nav{justify-content:space-between;color:inherit;font-weight:800}
+.mini .h{background:var(--a);color:#fff;border-radius:9px;padding:14px;margin:8px 0;font-size:17px;font-weight:800}
+.mini ul{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;list-style:none;text-align:center}
+.mini li{background:#ffffff26;border:1px solid #8884;border-radius:7px;padding:12px 2px}
+.note{margin:-22px 0 30px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.why div{border-radius:16px;padding:24px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:18px;min-height:130px;display:flex;align-items:end}
+.why div:first-child{grid-area:1/1/3/3;background:radial-gradient(circle at top,#38bdf84d,#0e1b31 70%);font-size:clamp(24px,3vw,34px);border-color:#38bdf866}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;list-style:none}
+.steps li{border-top:2px solid var(--line);padding-top:18px;position:relative}
+.steps li:before{content:"";position:absolute;top:-8px;inset-inline-start:0;width:14px;height:14px;border-radius:50%;background:var(--sky);box-shadow:0 0 16px var(--sky)}
+.steps b{font:800 34px Inter,sans-serif;color:var(--sky);display:block}
+.faq{max-width:780px}.q{border-bottom:1px solid var(--line)}
+.q button{width:100%;display:flex;justify-content:space-between;gap:12px;padding:20px 0;text-align:start;font-weight:600}
+.q button:after{content:"+";color:var(--sky);font-size:24px;line-height:1}.q.open button:after{content:"−"}
+.ans{display:grid;grid-template-rows:0fr;visibility:hidden;transition:.3s}.ans>div{overflow:hidden}.ans p{padding-bottom:20px}.open .ans{grid-template-rows:1fr;visibility:visible}
+.cta{text-align:center;background:linear-gradient(160deg,#10294a,#0b1830);border:1px solid #38bdf855;border-radius:24px;padding:60px 24px}
+.cta h2{margin-bottom:10px}.cta p{margin-bottom:26px}
+footer{border-top:1px solid var(--line);padding:40px 0 calc(90px + env(safe-area-inset-bottom));text-align:center;color:var(--mut)}
+footer nav{flex-wrap:wrap;justify-content:center;margin:18px 0}
+.fab{position:fixed;z-index:30;left:18px;bottom:calc(18px + env(safe-area-inset-bottom));width:58px;height:58px;border-radius:50%;background:#22c55e;display:grid;place-items:center;box-shadow:0 8px 28px #22c55e66;transition:.25s}
+.fab:hover{transform:scale(1.08)}[dir=ltr] .fab{left:auto;right:18px}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.js .rv.in{opacity:1;transform:none}
+@media(min-width:1001px){.why div:nth-child(n+6){grid-column:span 2}}
+@media(max-width:1000px){
+#menu{display:block}
+header nav{display:none;position:absolute;top:100%;inset-inline:0;background:#0a1528;flex-direction:column;gap:0;padding:8px 20px;border-bottom:1px solid var(--line)}
+header nav.open{display:flex}header nav a{padding:10px 0}
+.hero{grid-template-columns:1fr;padding:48px 0}
+.grid,.steps,.why{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){.grid,.steps{grid-template-columns:1fr}section{padding:56px 0}.why div{font-size:16px;padding:16px}.why div:first-child{grid-area:auto;grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="w bar">
+<a class="logo" href="#home">SITE<b>VO</b></a>
+<nav id="nav">
+<a href="#home" data-en="Home">الرئيسية</a>
+<a href="#services" data-en="Services">خدماتنا</a>
+<a href="#portfolio" data-en="Our work">معرض أعمالنا</a>
+<a href="#why" data-en="Why SITEVO?">لماذا SITEVO؟</a>
+<a href="#process" data-en="Process">طريقة العمل</a>
+<a href="#contact" data-en="Contact">تواصل معنا</a>
+</nav>
+<div class="tools"><button id="lang" type="button">EN</button><button id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="القائمة">☰</button></div>
+</div>
+</header>
+<main>
+<div class="w hero" id="home">
+<div>
+<h1 data-en="Your website is your window to the world.">موقعك الإلكتروني هو واجهتك للعالم.</h1>
+<p data-en="We design modern, fast websites that present your business professionally and make it easy for customers to discover your services and reach you.">نصمم مواقع عصرية وسريعة تساعد مشروعك يظهر بصورة احترافية، وتسهّل على عملائك يعرفوا خدماتك ويتواصلوا معاك.</p>
+<div class="btns">
+<a class="btn main wa" href="https://wa.me/201105484553" target="_blank" rel="noopener" data-en="Start your project">ابدأ مشروعك</a>
+<a class="btn" href="#services" data-en="See our services">شوف خدماتنا</a>
+</div>
+</div>
+<div class="browser" aria-hidden="true">
+<div class="top"><i></i><i></i><i></i><span>your-business.com</span></div>
+<div class="screen">
+<div class="banner" data-en="Fresh food, ordered in minutes">أكل طازة، وطلبك في دقايق</div>
+<div class="dishes">
+<div><i></i><span data-en="Grills">مشويات</span></div>
+<div><i></i><span data-en="Pizza">بيتزا</span></div>
+<div><i></i><span data-en="Meals">وجبات</span></div>
+</div>
+</div>
+</div>
+</div>
+
+<section id="services" class="alt"><div class="w">
+<h2 data-en="Our services">خدماتنا</h2>
+<div class="grid" id="sv"></div>
+</div></section>
+
+<section id="portfolio"><div class="w">
+<h2 data-en="Our work">معرض أعمالنا</h2>
+<p class="note" data-en="These are demo concepts. Links to real projects will be added once they are ready.">النماذج المعروضة مفاهيم تجريبية، وسيتم إضافة روابط المشاريع الفعلية عند تجهيزها.</p>
+<div class="grid" id="pf"></div>
+</div></section>
+
+<section id="why" class="alt"><div class="w">
+<h2 data-en="Why SITEVO?">لماذا SITEVO؟</h2>
+<div class="why rv">
+<div data-en="Designed around your business identity">تصميم مخصص لهوية نشاطك</div>
+<div data-en="Easy to use on every screen">تجربة سهلة على كل الشاشات</div>
+<div data-en="Clear contact with your customers">تواصل واضح مع عملائك</div>
+<div data-en="Clear delivery steps">خطوات تنفيذ واضحة</div>
+<div data-en="Professional design">تصميم احترافي</div>
+<div data-en="Mobile friendly">متوافق مع الموبايل</div>
+<div data-en="Attention to detail">اهتمام بالتفاصيل</div>
+</div>
+</div></section>
+
+<section id="process"><div class="w">
+<h2 data-en="How we work">طريقة العمل</h2>
+<ol class="steps rv">
+<li><b>01</b><h3 data-en="We understand your needs">نفهم احتياجك</h3><p data-en="We learn about your business, your audience and the goal of the website.">نتعرف على نشاطك والجمهور والهدف من الموقع.</p></li>
+<li><b>02</b><h3 data-en="We define the look and details">نحدد الشكل والتفاصيل</h3><p data-en="We agree on the pages, features and visual identity.">نتفق على الصفحات والمميزات والهوية البصرية.</p></li>
+<li><b>03</b><h3 data-en="We design and build">نصمم وننفذ</h3><p data-en="We start building and share a preview for your review.">نبدأ التنفيذ ونعرض عليك نسخة للمعاينة والمراجعة.</p></li>
+<li><b>04</b><h3 data-en="We review and deliver">نراجع ونسلّم</h3><p data-en="We test the website, address your notes and get it ready to launch.">نختبر الموقع ونعالج الملاحظات ثم نجهزه للإطلاق.</p></li>
+</ol>
+</div></section>
+
+<section id="faq" class="alt"><div class="w faq">
+<h2 data-en="Frequently asked questions">الأسئلة الشائعة</h2>
+<div class="q"><button type="button" aria-expanded="false" data-en="Does the website work on mobile?">هل الموقع بيشتغل على الموبايل؟</button><div class="ans"><div><p data-en="Yes. We make sure the design adapts to mobiles, tablets and computers.">أيوه، بنراعي إن التصميم يكون متجاوب مع الموبايل والتابلت والكمبيوتر.</p></div></div></div>
+<div class="q"><button type="button" aria-expanded="false" data-en="Can I receive orders on WhatsApp?">هل أقدر أستقبل الطلبات على واتساب؟</button><div class="ans"><div><p data-en="Yes. We can connect contact buttons or an order form to WhatsApp, depending on your business.">أيوه، نقدر نربط أزرار التواصل أو نموذج الطلب بواتساب حسب طبيعة نشاطك.</p></div></div></div>
+<div class="q"><button type="button" aria-expanded="false" data-en="How do I start?">إزاي أبدأ؟</button><div class="ans"><div><p data-en="Send us a message about your business and the kind of website you need, and we will get back to you with the details and next steps.">ابعتلنا رسالة بنشاطك ونوع الموقع اللي محتاجه، وهنرجعلك بالتفاصيل والخطوات المناسبة.</p></div></div></div>
+</div></section>
+
+<section id="contact"><div class="w"><div class="cta rv">
+<h2 data-en="Let your business take its next step.">خلّي مشروعك ياخد خطوته الجاية.</h2>
+<p data-en="Tell us about your idea and let us help you turn it into a professional website.">احكيلنا عن فكرتك، وخلينا نساعدك تحولها لموقع احترافي.</p>
+<a class="btn main wa" href="https://wa.me/201105484553" target="_blank" rel="noopener" data-en="Contact us on WhatsApp">تواصل معنا على واتساب</a>
+</div></div></section>
+</main>
+<footer><div class="w">
+<a class="logo" href="#home">SITE<b>VO</b></a>
+<p data-en="We design your digital presence, step by step.">نصمم حضورك الرقمي، خطوة بخطوة.</p>
+<nav id="fn"></nav>
+<p>© <span id="yr">2026</span> SITEVO. <span data-en="All rights reserved.">جميع الحقوق محفوظة.</span></p>
+</div></footer>
+<a class="fab wa" href="https://wa.me/201105484553" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path fill="#fff" stroke="none" d="M9 7.5l1.6 2.8-.9 1.2c.8 1.5 1.7 2.4 3.2 3.1l1.1-1 2.7 1.4c-.2 1.400-1.300 2.100-2.500 2C10.500 16.600 7.400 13.500 7.100 9.800 7.100 8.600 7.800 7.700 9 7.500Z"/></svg>
+</a>
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s), root=document.documentElement;
+/* [icon, ar title, en title, ar text, en text] */
+const services=[
+['<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h6M7 16h9"/>','مواقع تعريفية','Business websites','عرّف الناس بنشاطك وخدماتك ومميزاتك من خلال موقع احترافي يعكس هوية مشروعك.','Introduce your business, services and strengths through a professional website that reflects your identity.'],
+['<path d="M6 3v18M3 3v5a3 3 0 0 0 6 0V3M18 3c-3 2-3 8 0 10v8"/>','مطاعم ومنيو إلكتروني','Restaurants and digital menus','اعرض المنيو والأصناف والأسعار، وخلي العميل يطلب بسهولة عن طريق واتساب.','Show your menu, items and prices, and let customers order easily through WhatsApp.'],
+['<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>','كتالوج منتجات','Product catalogs','رتّب منتجاتك في أقسام واضحة بصورها وأسعارها، وسهّل على العملاء الوصول للي بيدوروا عليه.','Organize products into clear categories with photos and prices so customers find what they need.'],
+['<path d="M3 4h2l2.500 11h10l3-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/>','متاجر وطلبات أونلاين','Online stores and ordering','متجر إلكتروني يتيح للعملاء تصفح المنتجات وإضافتها إلى سلة المشتريات، ثم تجميع بيانات الطلب وإرسالها مباشرةً إلى صاحب النشاط عبر واتساب.','An online store where customers can browse products, add items to a shopping cart, and send their order details directly to the business owner through WhatsApp.'],
+['<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>','مواقع شخصية ومعارض أعمال','Personal sites and portfolios','اعرض خبراتك ومهاراتك ومشاريعك السابقة في موقع أنيق يعرّف الناس بيك.','Present your experience, skills and past projects on an elegant website that introduces you.'],
+['<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M9 15l2 2 4-4"/>','مواقع حجز المواعيد','Appointment booking websites','اعرض خدماتك واستقبل طلبات الحجز والمواعيد بطريقة منظمة تناسب طبيعة نشاطك.','Show your services and receive booking requests in an organized way that suits your business.']
+];
+/* [ar type, en type, bg, accent, text, ar headline, en headline, ar tiles, en tiles] */
+const work=[
+['سوبر ماركت','Supermarket','#f3f9ef','#2f7d32','#18321a','طلبات البيت كلها','Your weekly groceries','خضار|ألبان|مخبوزات','Veggies|Dairy|Bakery'],
+['مطعم وكافيه','Restaurant & café','#2a1c16','#a4512b','#f7e9dc','قهوتك وأكلك المفضل','Your favourite coffee and food','قهوة|فطار|حلويات','Coffee|Breakfast|Desserts'],
+['متجر ملابس','Clothing store','#f4f1f6','#4b2c5e','#2b1b35','تشكيلة الشتاء','Winter collection','رجالي|حريمي|أطفال','Men|Women|Kids'],
+['جيم ولياقة','Gym & fitness','#111214','#c62828','#fff','ابدأ تمرينك النهارده','Start training today','حديد|كارديو|مدرب','Weights|Cardio|Coach'],
+['شركة خدمات','Service company','#eef3f9','#17477e','#10243f','حلول لشغلك','Solutions for your business','صيانة|توريد|دعم','Repairs|Supply|Support'],
+['موقع حجز مواعيد','Appointment booking','#eefaf9','#0f766e','#10302d','احجز ميعادك','Book your appointment','السبت|الأحد|الإثنين','Sat|Sun|Mon']
+];
+const t=(ar,en)=>`data-en="${en.replace(/&/g,'&amp;')}">${ar.replace(/&/g,'&amp;')}`;
+$('#sv').innerHTML=services.map(s=>`<article class="card rv"><svg viewBox="0 0 24 24" aria-hidden="true">${s[0]}</svg><h3 ${t(s[1],s[2])}</h3><p ${t(s[3],s[4])}</p></article>`).join('');
+$('#pf').innerHTML=work.map(w=>{const en=w[8].split('|');return `<article class="card work rv"><div class="mini" aria-hidden="true" style="--m:${w[2]};--a:${w[3]};--t:${w[4]}"><nav><span ${t(w[0],w[1])}</span><span>☰</span></nav><div class="h" ${t(w[5],w[6])}</div><ul>${w[7].split('|').map((x,i)=>`<li ${t(x,en[i])}</li>`).join('')}</ul></div><div class="info"><h3 ${t(w[0],w[1])}</h3></div></article>`}).join('');
+$('#fn').innerHTML=$('#nav').innerHTML;
+
+const items=$$('[data-en]');
+items.forEach(e=>e.dataset.ar=e.textContent);
+function setLang(l){
+  const en=l==='en';
+  root.lang=l;root.dir=en?'ltr':'rtl';
+  items.forEach(e=>e.textContent=e.dataset[l]);
+  $('#lang').textContent=en?'AR':'EN';
+  $('#lang').setAttribute('aria-label',en?'التبديل إلى العربية':'Switch to English');
+  $('#menu').setAttribute('aria-label',en?'Menu':'القائمة');
+  $('.fab').setAttribute('aria-label',en?'Contact us on WhatsApp':'تواصل معنا على واتساب');
+  document.title=en?'SITEVO | Web design and development':'SITEVO | تصميم وتطوير المواقع';
+  $('meta[name=description]').content=en?'SITEVO designs and builds websites for shops, restaurants, companies and individuals.':'SITEVO: تصميم وتطوير مواقع إلكترونية للمحلات والمطاعم والشركات والأفراد.';
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+$('#lang').onclick=()=>setLang(root.lang==='ar'?'en':'ar');
+let saved;try{saved=localStorage.getItem('lang')}catch(e){}
+if(saved==='en')setLang('en');
+
+const nav=$('#nav'),menu=$('#menu');
+const toggle=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'✕':'☰'};
+menu.onclick=()=>toggle(!nav.classList.contains('open'));
+nav.onclick=e=>{if(e.target.tagName==='A')toggle(false)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
+
+$$('.q button').forEach(b=>b.onclick=()=>b.setAttribute('aria-expanded',b.parentElement.classList.toggle('open')));
+$('#yr').textContent=new Date().getFullYear();
+
+if('IntersectionObserver' in window){
+  root.classList.add('js');
+  const io=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+  $$('.rv').forEach(e=>{io.observe(e);e.addEventListener('transitionend',()=>{if(e.classList.contains('card'))e.classList.remove('rv','in')})});
+}
+})();
+</script>
+</body>
+</html>
